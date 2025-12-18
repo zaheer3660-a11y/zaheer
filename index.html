@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Logo Animation</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #0a1a2f;
+            font-family: Arial, sans-serif;
+        }
+
+        .logo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(
+                to bottom,
+                #fcf9f9 0%,
+                #fffdfd 33%,
+                rgb(25, 218, 7) 33%,
+                rgb(25, 218, 7) 66%,
+                #0ac110 66%
+            );
+            transition: transform 0.6s ease;
+        }
+
+        .rotate {
+            transform: rotate(360deg) scale(1.1);
+        }
+
+        button {
+            position: absolute;
+            bottom: 40px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo" id="logo"></div>
+
+    <button onclick="animateLogo()">Animate Logo</button>
+
+    <!-- JAVASCRIPT (SOLVED HERE) -->
+    <script>
+        function animateLogo() {
+            document.getElementById("logo").classList.toggle("rotate");
+        }
+    </script>
+
+</body>
+</html>
